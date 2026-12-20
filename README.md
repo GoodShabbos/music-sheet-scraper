@@ -1,7 +1,5 @@
-<a href="https://addons.mozilla.org/en-US/firefox/addon/music-score-downloader/"><img alt="Firefox Addons" width="218px" src="assets/firefox-addon-logo.svg"/></a>
-<a href="https://microsoftedge.microsoft.com/addons/detail/aegblfpiokmhabjiokpdegajkdmnpmdk"><img alt="Edge Addons" width="150px" src="assets/edge-extension-logo.png"/></a>
 
-# Musescore Downloader
+# Free Musescore Music Sheets Downloader
 
 Browser extension allowing you to download:
 
@@ -18,15 +16,6 @@ to get PDF, MusicXML, MSCZ, MP3, and more. The same method can be used to get al
 
 <img src="https://raw.githubusercontent.com/ingui-n/musescore-downloader/master/assets/screenshots/extension.png" alt="Beautiful image of the extension"/>
 
-## Take-down by Musescore on Chrome Web Store
-
-Long story short Chrome removed the extension from Web Store because of Musescore request.
-[Shortened take-down email](chrome-web-store-takedown.md)
-
-- Violation `Blue Copper`: Providing unauthorized access to content behind paywall restrictions in the
-  site: https://musescore.com
-- Violation `Blue Lithium`: Providing unauthorized access to content behind login restrictions in the
-  site: https://musescore.com
 
 ## Installation
 
@@ -73,10 +62,4 @@ Long story short Chrome removed the extension from Web Store because of Musescor
 * Vivaldi
 * (basically all Chromium browsers)
 
-Please use this extension for study purposes only.
-
-<img src="https://raw.githubusercontent.com/ingui-n/musescore-downloader/master/assets/screenshots/screenshot.png" alt="Beautiful image with extension on Musescore website"/>
-
-## License
-
-This extension is released under [the MIT License](./LICENSE) (Expat variation).
+Pl
